@@ -1,0 +1,3 @@
+## Features
+
+Each endpoint is handled by a class that implements the appropirate GET. We built four classes that handle different functions for the robot. One class handles GPS data, another handles sounds, another handles status updates, and the final handles basic motor controls. Based upon the arguments sent with particular endpoint, we can make a decision as to how we would like to respond. RESTful argsuments are send as mappings, such as **arg1=val1&arg2=val2.** Flask handles the argument parsing for us, so inside each class we can check for the arguments and their values using **request.args.get(*arg*).** This makes it very easy to determine whether we should stop or go, or play a siren sound or a successful action sound, for example.
