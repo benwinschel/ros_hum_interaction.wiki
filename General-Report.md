@@ -9,10 +9,10 @@ The two approaches that we had were:
 2. Robot API (Using Python, Flask, and ROS to establish a connection between web services and people)
 
 ## Learnings and Discoveries
-
+TODO
 
 ## Successes and Failures
-
+TODO
 
 ## Final Result(s)
 Two emerging results have been uploaded to this repo and are discussed in detail outside of the general report.
@@ -39,6 +39,10 @@ Possible improvements suggested by the Human Interaction Team include:
 * _Team Formation._ Teams should be formed beforehand based on skills and such, but their projects should be proposed to the staff based on their interest and abilities.
 * _Changing Class Times_. Possibly, two classes a week would be better than 3 hour meetings. That would account for mid-week deliverables and let students manage their time better. There should also be dedicated lab time (reserve a room and work with the robots altogether). 
 * _Advanced Notice._ Resources such as the papers that we had to read would be more effective in discussion if we were assigned that task in a class meeting rather than over email. Everything specified to do should be determined earlier.
+
 ## ROS as a Framework
+TODO
+
 ## Moving Forward (thoughts for the next generation)
+TODO
 We have designed an architecture 
