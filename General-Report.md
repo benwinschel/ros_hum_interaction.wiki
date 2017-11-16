@@ -37,6 +37,7 @@ Possible improvements suggested by the Human Interaction Team include:
 * _Git and Arduino Intros._ IF Arduino mBot coding stays in the course, partner it with an _Intro to Git_ because students will find it useful IF they never used git before (or in the correct way).
 * _ROS Configurations._ Everyone uses the same virtual machine with ROS where all packages and such are determined beforehand. This will save a lot of time and frustration from students and it that can be allocated to something more useful. Note that we know that this is still currently being worked on, but should be finalized for next semester.
 * _Team Formation._ Teams should be formed beforehand based on skills and such, but their projects should be proposed to the staff based on their interest and abilities.
+* _Changing Class Times_. Possibly, two classes a week would be better than 3 hour meetings. That would account for mid-week deliverables and let students manage their time better. There should also be dedicated lab time (reserve a room and work with the robots altogether). 
 * _Advanced Notice._ Resources such as the papers that we had to read would be more effective in discussion if we were assigned that task in a class meeting rather than over email. Everything specified to do should be determined earlier.
 ## ROS as a Framework
 ## Moving Forward (thoughts for the next generation)
