@@ -1,0 +1,1 @@
+The purpose of this page is to go deeper into the code we created and struggles that we ran into during the course of voice interaction.
