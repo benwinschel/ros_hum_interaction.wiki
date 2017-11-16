@@ -1,5 +1,7 @@
 [Home](https://github.com/rosalind210/ros_hum_interaction/wiki)   
 
+[General Report](https://github.com/rosalind210/ros_hum_interaction/wiki/General-Report)  
+
 [Pocketsphinx Kinetic](https://github.com/rosalind210/ros_hum_interaction/wiki/pocketsphinx)  
 
 [Web Server Approach](https://github.com/rosalind210/ros_hum_interaction/wiki/Web-Service-Approach)
