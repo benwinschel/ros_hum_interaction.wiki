@@ -12,7 +12,12 @@ The two approaches that we had were:
 
 
 ## Successes and Failures
+
+
 ## Final Result(s)
+Two emerging results have been uploaded to this repo and are discussed in detail outside of the general report.
+That is, we have established a Proof of Concept for compatibility of ROS Kinetic using Pocketsphinx and Pyttsx as well as a Robot (Web) API.
+
 ## Restart? (What would we do differently if we started over? Team dynamics, pursuing different approaches, etc.)
 We had a healthy balance of workloads and strong urge to get things done quickly in this group. We always felt, though, that if one of our group members had stayed, we could've been a strong team that produced significant output.
 
