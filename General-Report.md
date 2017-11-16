@@ -30,5 +30,14 @@ This isn't to say that text-to-speech (TTS) and speech-to-text (STT) was a bad i
 The last thing that we would like to have used was the wit.ai campus map project. Another student in our class had created an API to recognize buildings all over campus. We looked into it for a small time frame and it was compatible with ROS, but extremely out of date. The owner of the Wit ROS repo had only responded to me now with a possible solution of fixing his package. If we considered this earlier, we might have been able to get a solution from the owner a lot sooner and use it during one of our iterations.
 
 ## Improvements for the Course
+Possible improvements suggested by the Human Interaction Team include:
+* _Live coding and learning in class._ Students follow along on their laptops. Include a "structured practice" segment in the class where the TAs and professors are their for guidance, but students could practice the concepts they learned in class by practicing themselves. (Ex: A lesson would be "learning to create your own ROS package" and a structured practice would be "create your own ROS package using...(insert task requirements here)").
+* _An ease into class._ The course should NOT feel like a weed-out. Students are enthusiastic coming into the class and selected based on merit and passion. Thus, there needs to be a little spoon-feeding with lectures early on, then gradually an independence into their own projects. (We'd suggest that the ROS programming assignment marks this transition).
+* _Possible Pre-work._ Maybe it'll be more effective to get students knowing concepts before class starts so that class starts out strong.
+* _Git and Arduino Intros._ IF Arduino mBot coding stays in the course, partner it with an _Intro to Git_ because students will find it useful IF they never used git before (or in the correct way).
+* _ROS Configurations._ Everyone uses the same virtual machine with ROS where all packages and such are determined beforehand. This will save a lot of time and frustration from students and it that can be allocated to something more useful. Note that we know that this is still currently being worked on, but should be finalized for next semester.
+* _Team Formation._ Teams should be formed beforehand based on skills and such, but their projects should be proposed to the staff based on their interest and abilities.
+* _Advanced Notice._ Resources such as the papers that we had to read would be more effective in discussion if we were assigned that task in a class meeting rather than over email. Everything specified to do should be determined earlier.
 ## ROS as a Framework
 ## Moving Forward (thoughts for the next generation)
+We have designed an architecture 
