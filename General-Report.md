@@ -46,7 +46,9 @@ Possible improvements suggested by the Human Interaction Team include:
 * _Advanced Notice._ Resources such as the papers that we had to read would be more effective in discussion if we were assigned that task in a class meeting rather than over email. Everything specified to do should be determined earlier.
 
 ## ROS as a Framework
-TODO
+ROS is an effective way to start software engineers in robotics without any prior experience of hardware and electronics concepts. It has an active community, constant additions to packages, documentation from a lot of users, and more. In the future, it may be necessary to have a Computer Science hardware course that is a pre or co-requisite to this course. That may be the only time where it's appropriate to incorporate hardware into software. Other than that, additivity of the robot should be the only thing considered so that more processing power could be added as more module are added.
+
+ROS also reinforces the concepts of what robotics should be. It should be short, concise, and simple code, where nodes are in their own world and cohesively interact with each other to make complex software. Furthermore, consider the current prerequisites of this course as well as the pool of students to be admitted: Data Structures and Algorithms and Advanced Programming in Java. This is a good way to practice code that you can see have results effectively in the real world. Some ways of modeling ROS frameworks can also be depicted by detailed graphs with edges, vectors, and nodes. Overall, we believe that ROS should not be removed from the curriculum any time soon. It is the right direction with our resources at the moment.
 
 ## Moving Forward (thoughts for the next generation)
 TODO
