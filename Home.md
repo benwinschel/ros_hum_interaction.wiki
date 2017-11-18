@@ -12,8 +12,4 @@ Some of this wiki is a _replication of the various README files_ we have scatter
 * Moving Forward (thoughts for the next generation)
 
 TODO:
-1. Document the objectives, learnings, successes and failures, and final result of the work by the team
-2. Questions to reflect on:
-What would we do different on our team if we were to do it over again?
-How would we as a team recommend the course to be improved for next semester?
-Is ROS the right framework for us to use? Are there other options? Should we write our own?
+Pocketsphinx documentation, partitioning of useful data in the READMEs.
