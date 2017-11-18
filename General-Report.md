@@ -20,10 +20,15 @@ From an organizational level, we discovered that human interaction was a bit mor
 ## Successes and Failures
 ### Successes
 **Pocketsphinx, Pyttsx, and ROS Kinetic**
-
+**Robot API**
 ### Failures
+**Preexisting APIs**  
+_Google API Minor Failure_  
+We used the Google API, but a lot of existing clouds and APIs are activated by hot words. We seemed to rig it so that we only have to say it one time, but we began to wonder if api.ai (DialogFlow) would be the best solution moving forward. The reason why we thought this was risky was because of request/client/server_session tokens and complications with the internet. Thus, our conversation in one meeting led us to want to produce our own self-contained voice recognition project.
+_Wit.ai_
+We were also guided to use wit.ai because someone had a project of a Campus Map that we might have been able to implement using ROS. When we discovered a ROS package for wit, it was 4 versions old, and a lot of wit/ROS syntax had changed. It would have been a great solution because of an already trained AI, but it may take time for it to be reused in the ROS world again. (wait for it to be updated, but also see an issue that the owner had resolved for me at: 
 **Pocketsphinx, Pyttsx, and ROS Kinetic**
-
+_
 _Failure of Action Servers as Discussed in The Following Email: (THE Final Voice Recognition Trial)_
 > We've tried using the pyttsx action server and as a result have more proof that we may need to invest in a more powerful board for the next generation of students. Here are the tests that we ran on Leonardo yesterday (some of which are recorded with discussion between Ben and I on what the cause might be):
 
@@ -38,6 +43,10 @@ _Failure of Action Servers as Discussed in The Following Email: (THE Final Voice
 > 3.5. Tried using sleep and delayed timing. Same result as 3.
 
 > Interesting observation: In steps 2 - 3.5, if we reset the server, we'd get a bunch of "Hi I am Leonardo" responses that weren't complete from the previous iteration. Dealing with a lot of threads over a long continuous time results in errors, especially on a board that's not powerful enough.
+
+**Robot API**  
+_Raspberry Pi Express_  
+Having no prior knowledge on network concepts, we were guided to use Express. We later came to discover that Flask and Express work basically the same way, Express was just out of convenience of the pi. However, we wanted to do all of our scripting with Python so that it may work with ROS. Flask was the best solution, which provided us with the success described above.
 
 ## Final Result(s)
 Two emerging results have been uploaded to this repo and are discussed in detail outside of the general report.
