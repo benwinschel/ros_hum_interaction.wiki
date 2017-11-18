@@ -1,1 +1,3 @@
-todo
+We envisioned our Pocketsphinx implementation to be able to take simple voice commands and subsequently trigger appropriate ROS commands based on the STT result. This was done by running the **recognizer.py** file which published the STT results to a predetermined ROS topic and then subscribing to the topic in another node. We essentially tried to create a chain that originated with the voice command of the user and ended with the execution of the ROS command:
+
+_Human Speech_ --> _Pocketsphinx(recognizer.py)_ --> _ROS topic_ <-- _ROS subscriber (Appropriate command triggered in callback)_
