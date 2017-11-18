@@ -51,5 +51,12 @@ ROS is an effective way to start software engineers in robotics without any prio
 ROS also reinforces the concepts of what robotics should be. It should be short, concise, and simple code, where nodes are in their own world and cohesively interact with each other to make complex software. Furthermore, consider the current prerequisites of this course as well as the pool of students to be admitted: Data Structures and Algorithms and Advanced Programming in Java. This is a good way to practice code that you can see have results effectively in the real world. Some ways of modeling ROS frameworks can also be depicted by detailed graphs with edges, vectors, and nodes. Overall, we believe that ROS should not be removed from the curriculum any time soon. It is the right direction with our resources at the moment.
 
 ## Moving Forward (thoughts for the next generation)
-TODO
-We have designed an architecture 
+We have designed an architecture that should be easy to pick up again at a later date, with the intention of being able to integrate/bridge interior and exterior navigation (or whatever the future focuses are).
+
+Voice interaction should work fine when a stronger processor is being used. There needs to be a way to figure out how to deal with noise interference when using this module with exterior navigation. Additionally, the tweaks that may have to be dealt with are changing the dictionary and language models files, and adding a NLP processor to understand directions specifically for our API.
+
+Our Robot API is good to go, with need of implementation of a possible priority queue and request/text handling and better UI design. For instance, our ATS section expects a bunch of strings coming in from time to time from different modules. (which one gets the higher priority? Think of it as a brain—the robot will have many thoughts but they would want to say the most important thing in their minds today. Or...you can have an output of many thoughts all on one page.) You may also consider publishing to different topics on the robot if you want to add new features.
+
+Going forward, you, as the next generation, will have to decide which is best to use. If you realize substantially that there is a better way, then by all means use that. 
+
+A final remark: the most important thing is that the human interaction team bridges all modules together. There's no way for a robot to do something right without human intervention (yet!). Ensure that you are constantly communicating with other projects to figure out ideas on how to link everything together.
