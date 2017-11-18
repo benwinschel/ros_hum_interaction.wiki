@@ -16,8 +16,28 @@ During our investigation of these STT/TTS offerings we also learned just how exp
 In terms of human interaction, we ultimately discovered that there are only two effective methods that could allow any individual to interact with the TB3. We realized a few weeks into our project that voice and gestures are the only two modes of communication that everyone has in common. We were tempted to produce a solution that worked with a IR remote, or Bluetooth clicker, but we further realized that such solutions would only work for members of our class, which is an unacceptably small subset of the overall Brandeis population. This is why we chose to stick with the voice path, even though we encountered so many difficulties along the way.
 
 From an organizational level, we discovered that human interaction was a bit more abstract than the indoor and outdoor navigation teams, since our direction was somewhat dependent on the needs of the other teams. Since we never truly discussed integration fully, we remained somewhat segregated throughout the semester and our progress was a best guess as to what the other teams might find useful. This made it difficult at times to pick a new direction, since we didn't have a lot of input as to what the other teams would like to see. We are in no way insinuating that the other teams did not support us when we had questions or asked for suggestions. We are simply highlighting the fact that our lack of continuous integration magnified the dependent nature of the human interaction team. 
+
 ## Successes and Failures
-TODO
+### Successes
+**Pocketsphinx, Pyttsx, and ROS Kinetic**
+
+### Failures
+**Pocketsphinx, Pyttsx, and ROS Kinetic**
+
+_Failure of Action Servers as Discussed in The Following Email: (THE Final Voice Recognition Trial)_
+> We've tried using the pyttsx action server and as a result have more proof that we may need to invest in a more powerful board for the next generation of students. Here are the tests that we ran on Leonardo yesterday (some of which are recorded with discussion between Ben and I on what the cause might be):
+
+> 1. Tried one request for an action using the basic action_request and wait_for_server commands. Everything worked fine.
+
+> 2. Ambitiously tried to use pocketsphinx with the actions provided. It only worked one time. We thought it was pocketsphinx so it led us to...
+
+> 2.5. Well actually we side tracked a bit and tried to test multiple requests at one time, just by request of the user. So, we tested 3 or 4 simple requests from the server. The first 2 were fine, but we observed that as we kept requesting, it got slower and slower to respond. Around the 5th request it completely stopped, and we thought it was frozen at that time. In fact, it responded randomly around five minutes later, and this observation has led us to think that it the power of the pi can't handle the multi-threading and blocking as well as our computers.
+
+> 3. (stemming off Step 2)...create a dummy node that feeds a string to our "action client" node. We noticed that it failed very quickly, but in our video it's creating so many threads that it interferes with the computer's processing (due to all the context switching).
+
+> 3.5. Tried using sleep and delayed timing. Same result as 3.
+
+> Interesting observation: In steps 2 - 3.5, if we reset the server, we'd get a bunch of "Hi I am Leonardo" responses that weren't complete from the previous iteration. Dealing with a lot of threads over a long continuous time results in errors, especially on a board that's not powerful enough.
 
 ## Final Result(s)
 Two emerging results have been uploaded to this repo and are discussed in detail outside of the general report.
