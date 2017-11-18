@@ -4,7 +4,7 @@
 
 [Pocketsphinx and ROS Kinetic](https://github.com/rosalind210/ros_hum_interaction/wiki/pocketsphinx)  
 
-[Web Server Approach](https://github.com/rosalind210/ros_hum_interaction/wiki/Web-Service-Approach)
+[Robot API: Web Server Approach Using ROS and Flask](https://github.com/rosalind210/ros_hum_interaction/wiki/Web-Service-Approach)
 
    * [Implementation](https://github.com/rosalind210/ros_hum_interaction/wiki/Implementation)
    * [Dependencies](https://github.com/rosalind210/ros_hum_interaction/wiki/Dependencies)
