@@ -44,7 +44,8 @@ We tried using espeak and festival to see if it would speak using that package. 
    
 _Python Threading_  
 We tried to use “from multithreading import Process” and see if we could start separate processes with the parameters to have the Turtlebot say more. With this method, the code doesn’t say anything at all.
-We then tried to use “from threading import Thread,” but it delivers the same output that espeak and pyttsx did. We tried joining, terminating threads after a while, blocking threads and none of those solutions worked.  
+We then tried to use “from threading import Thread,” but it delivers the same output that espeak and pyttsx did. We tried joining, terminating threads after a while, blocking threads and none of those solutions worked. 
+   
 _Failure of Action Servers as Discussed in The Following Email: (THE Final Voice Recognition Trial)_
 > We've tried using the pyttsx action server and as a result have more proof that we may need to invest in a more powerful board for the next generation of students. Here are the tests that we ran on Leonardo yesterday (some of which are recorded with discussion between Ben and I on what the cause might be):
 
