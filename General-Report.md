@@ -29,16 +29,16 @@ We've created a website that can be accessible via the robot's IP address. This 
 ### Failures
 **Preexisting APIs**  
 _Google API Minor Failure_  
-We used the Google API, but a lot of existing clouds and APIs are activated by hot words. We seemed to rig it so that we only have to say it one time, but we began to wonder if api.ai (DialogFlow) would be the best solution moving forward. The reason why we thought this was risky was because of request/client/server_session tokens and complications with the internet. Thus, our conversation in one meeting led us to want to produce our own self-contained voice recognition project.
-_Wit.ai_
+We used the Google API, but a lot of existing clouds and APIs are activated by hot words. We seemed to rig it so that we only have to say it one time, but we began to wonder if api.ai (DialogFlow) would be the best solution moving forward. The reason why we thought this was risky was because of request/client/server_session tokens and complications with the internet. Thus, our conversation in one meeting led us to want to produce our own self-contained voice recognition project.  
+_Wit.ai_  
 We were also guided to use wit.ai because someone had a project of a Campus Map that we might have been able to implement using ROS. When we discovered a ROS package for wit, it was 4 versions old, and a lot of wit/ROS syntax had changed. It would have been a great solution because of an already trained AI, but it may take time for it to be reused in the ROS world again. (wait for it to be updated, but also see an issue that the owner had resolved for me at: https://github.com/LoyVanBeek/wit_ros/issues/4#event-1335996298).  
 
-**Pocketsphinx, Pyttsx, and ROS Kinetic**
+**Pocketsphinx, Pyttsx, and ROS Kinetic**  
 _Publisher and Subscriber_  
 The architecture of a publisher/subscriber should be very simple. We tried passing in a string from the webcam so that a response would be outputted by a speaker, and having a callback, but that produced an odd threading value.  
 _Espeak, Festival, Sound_Play_  
 We tried using espeak and festival to see if it would speak using that package. They didn’t work as well, and provided the same issue. sound_play was a package from ROS, but it only plays audio files, so we don't really want to be using that.  
-_Python Threading_
+_Python Threading_  
 We tried to use “from multithreading import Process” and see if we could start separate processes with the parameters to have the Turtlebot say more. With this method, the code doesn’t say anything at all.
 We then tried to use “from threading import Thread,” but it delivers the same output that espeak and pyttsx did. We tried joining, terminating threads after a while, blocking threads and none of those solutions worked.  
 _Failure of Action Servers as Discussed in The Following Email: (THE Final Voice Recognition Trial)_
