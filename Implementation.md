@@ -1,5 +1,5 @@
 
-## Implementation test
+## Implementation
 
 In order to put a web server on the TB3, we needed to be aware of its hardware limitations as well as our recent exposure to web server design.
 The two main choices were REST and RPC, with REST having a much lower barrier to entry and more modules in Python. In terms of ease of use, we found that Flask (https://flask-restful.readthedocs.io/en/latest/quickstart.html) would let us build a RESTful API in the shortest amount of time.
