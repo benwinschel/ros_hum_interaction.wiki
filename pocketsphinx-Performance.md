@@ -1,1 +1,6 @@
-todo
+## Launching/Running Nodes and Publishing to the Topic:
+Change roslaunch launch file in launch subfolder to only include _dict arg, pointing it to where the .dic file is as generated from the above site. The other arguments will be refernce from inside the recognizer.py file itself.
+
+Individual words will be published to the 'voice' topic, as specified in recognizer.py. This can be changed to any topic that you would like, and you just have to change to subscribers to that topic.
+
+To launch everything as a ROS node, just run roslaunch *name_of_ROS_package* *name_of_launch_file*. This will start the publishing of pocketsphinx data onto the specified topic, which you can subscribe to. An example of this is in voice.py, which sets up a subscriber to the voice node and has a callback which calls the pyttsx runAndWait() method to respond. __Important Note: This method of feeding data from pocketsphinx into a ROS callback does not work on the Raspberry Pi. This is due to a threading issue with the pyttsx runAndWait() method.__
