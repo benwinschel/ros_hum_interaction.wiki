@@ -24,20 +24,24 @@ _Functioning Model and POC for Future Usage_
 We've created and configured Pocketsphinx with ROS Kinetic. The code should work with a stronger processor, such as a computer's.  
 
 **Robot API**  
+_Flask and ROS_  
 We've created a website that can be accessible via the robot's IP address. This website can give commands to the robot or hear back from the robot.  
 
 ### Failures
 **Preexisting APIs**  
 _Google API Minor Failure_  
 We used the Google API, but a lot of existing clouds and APIs are activated by hot words. We seemed to rig it so that we only have to say it one time, but we began to wonder if api.ai (DialogFlow) would be the best solution moving forward. The reason why we thought this was risky was because of request/client/server_session tokens and complications with the internet. Thus, our conversation in one meeting led us to want to produce our own self-contained voice recognition project.  
+  
 _Wit.ai_  
 We were also guided to use wit.ai because someone had a project of a Campus Map that we might have been able to implement using ROS. When we discovered a ROS package for wit, it was 4 versions old, and a lot of wit/ROS syntax had changed. It would have been a great solution because of an already trained AI, but it may take time for it to be reused in the ROS world again. (wait for it to be updated, but also see an issue that the owner had resolved for me at: https://github.com/LoyVanBeek/wit_ros/issues/4#event-1335996298).  
-
+  
 **Pocketsphinx, Pyttsx, and ROS Kinetic**  
 _Publisher and Subscriber_  
 The architecture of a publisher/subscriber should be very simple. We tried passing in a string from the webcam so that a response would be outputted by a speaker, and having a callback, but that produced an odd threading value.  
+  
 _Espeak, Festival, Sound_Play_  
-We tried using espeak and festival to see if it would speak using that package. They didn’t work as well, and provided the same issue. sound_play was a package from ROS, but it only plays audio files, so we don't really want to be using that.  
+We tried using espeak and festival to see if it would speak using that package. They didn’t work as well, and provided the same issue. sound_play was a package from ROS, but it only plays audio files, so we don't really want to be using that. 
+   
 _Python Threading_  
 We tried to use “from multithreading import Process” and see if we could start separate processes with the parameters to have the Turtlebot say more. With this method, the code doesn’t say anything at all.
 We then tried to use “from threading import Thread,” but it delivers the same output that espeak and pyttsx did. We tried joining, terminating threads after a while, blocking threads and none of those solutions worked.  
@@ -60,8 +64,8 @@ The above failure is associated with our trial to use services. Services and act
 
 **Robot API**  
 _Raspberry Pi Express_  
-Having no prior knowledge on network concepts, we were guided to use Express. We later came to discover that Flask and Express work basically the same way, Express was just out of convenience of the pi. However, we wanted to do all of our scripting with Python so that it may work with ROS. Flask was the best solution, which provided us with the success described above.
-
+Having no prior knowledge on network concepts, we were guided to use Express. We later came to discover that Flask and Express work basically the same way, Express was just out of convenience of the pi. However, we wanted to do all of our scripting with Python so that it may work with ROS. Flask was the best solution, which provided us with the success described above.  
+  
 *There are many failures, but in the end, no one is going to see your failures except yourself.* We've struggled a lot throughout the project iterations but we've brought so much to the table, and we've learned so much. Our failures have led to discovery and success in such an early stage of this project, so keep trying.
 
 ## Final Result(s)
