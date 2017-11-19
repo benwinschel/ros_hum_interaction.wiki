@@ -1,5 +1,5 @@
 ## Launching/Running Nodes and Publishing to the Topic:
-Change roslaunch launch file in launch subfolder to only include _dict arg, pointing it to where the .dic file is as generated from the above site. The other arguments will be refernce from inside the recognizer.py file itself.
+Change the _roslaunch launch file_ in the _launch_ subdirectory to only include _dict arg, pointing it to where the _.dic_ file is as generated from the above site. The other arguments will be referenced from inside the recognizer.py file itself.
 
 Individual words will be published to the 'voice' topic, as specified in recognizer.py. This can be changed to any topic that you would like, and you just have to change to subscribers to that topic.
 
