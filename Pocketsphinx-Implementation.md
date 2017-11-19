@@ -6,6 +6,6 @@ With this structure, we wanted Pocketsphinx to wait for our full command and the
 
 In order for Pocketsphinx to work, we needed a corpus, which was a special language model file that was generated from a text file using this tool: http://www.speech.cs.cmu.edu/tools/lmtool-new.html. This meant that every time we needed Pocketsphinx to recognize a new word, we needed to add the word to our text file and then regenerate the **.lm** file using CMU's tool.
 
-Pocketsphinx also needs a model to perform STT. We do not have any background in CompLing, so we were only comfortable using the preexisting models. Unfortunately, the given HMMs given had extremely poor performance, which made testing and new approaches very difficult to implement.
+Pocketsphinx also needs a model to perform STT. We do not have any background in CompLing, so we were only comfortable using the preexisting models. Unfortunately, the HMMs given had extremely poor performance, which made testing and new approaches very difficult to implement.
 
 We also tried to use the *pyttsx* TTS module in order to go in the other direction. This would allow us to communicate with the TB3 as well as issue it commands.
