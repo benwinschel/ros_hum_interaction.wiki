@@ -1,1 +1,4 @@
-The purpose of this page is to go deeper into the code we created and struggles that we ran into during the course of voice interaction.
+# Purpose
+The purpose of this section is to go deeper into the code we created and struggles that we ran into during the course of voice interaction that have been described in src/README, alt-src/README, and the homepage README.
+
+Our idea was to have a robot completely have self-contained voice and listening functionality. That way, it can alert any person around it that it's encountering any issues or have a person talk to it. After research and development in our first two iterations of the project, we have concluded that TTS and STT should be set aside and brought back in the future. There was difficulty in getting pyttsx to work effectively with ROS. 
