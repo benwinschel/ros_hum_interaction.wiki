@@ -6,6 +6,7 @@ Projects that will be discussed include:
 * Pocketsphinx with ROS Kinetic
 * Robot API
   
+  
 Aside from code, topics that will be discussed in the General Report include:
 
 * Objectives of Our Project
