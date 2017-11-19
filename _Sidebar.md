@@ -13,8 +13,8 @@
 
 [Robot API: Web Server Approach Using ROS and Flask](https://github.com/rosalind210/ros_hum_interaction/wiki/Web-Service-Approach)
 
-   * [Implementation](https://github.com/rosalind210/ros_hum_interaction/wiki/Implementation)
-   * [Dependencies](https://github.com/rosalind210/ros_hum_interaction/wiki/Dependencies)
-   * [Features](https://github.com/rosalind210/ros_hum_interaction/wiki/Features)
-   * [Performance](https://github.com/rosalind210/ros_hum_interaction/wiki/Performance)
-   * [Future Considerations](https://github.com/rosalind210/ros_hum_interaction/wiki/Future-Considerations)
+   * [Implementation](https://github.com/rosalind210/ros_hum_interaction/wiki/Robot-API-Implementation)
+   * [Dependencies](https://github.com/rosalind210/ros_hum_interaction/wiki/Robot-API-Dependencies)
+   * [Features](https://github.com/rosalind210/ros_hum_interaction/wiki/Robot-API-Features)
+   * [Performance](https://github.com/rosalind210/ros_hum_interaction/wiki/Robot-API-Performance)
+   * [Future Considerations](https://github.com/rosalind210/ros_hum_interaction/wiki/Robot-API-Future-Considerations)
